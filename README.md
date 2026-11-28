@@ -24,7 +24,7 @@ La XHC MKX équipe beaucoup de fraiseuses chinoises (6040, 3040…), mais elle n
 2. Télécharger ce dépôt, brancher la carte, **fermer Mach3**.
 3. Lancer `lancer_cnc_eth.bat`, ou `lancer_cnc_manivelle.bat` avec une manivelle.
 4. Dans gSender : connexion **réseau**, IP de ce PC, port **2323**. gSender peut tourner sur un autre PC.
-5. Régler la machine (`$100`–`$132`, `$3`, `$30`) **avant le premier mouvement**.
+5. **Avant le premier mouvement**, entrer les réglages de votre machine dans gSender (Configuration → Firmware) : pas par mm, vitesses, accélérations et courses des axes (`$100` à `$132`), sens des axes (`$3`) et vitesse maximale de la broche (`$30`). Les valeurs par défaut sont celles de la machine de l'auteur et ne conviennent sans doute pas à la vôtre. Détails dans le [guide](docs/GUIDE.md), section 4.
 
 📖 [Guide complet](docs/GUIDE.md) · 🎛️ [Manivelle](docs/MANIVELLE.md) · 🔌 [Protocole USB](docs/PROTOCOLE.md)
 
@@ -58,7 +58,7 @@ The XHC MKX is found on many Chinese mills (6040, 3040…), but it only works wi
 2. Download this repository, plug the card in, **close Mach3**.
 3. Run `lancer_cnc_eth.bat`, or `lancer_cnc_manivelle.bat` with a pendant.
 4. In gSender: **network** connection, this PC's IP, port **2323**. gSender may run on another PC.
-5. Set up the machine (`$100`–`$132`, `$3`, `$30`) **before the first move**.
+5. **Before the first move**, enter your machine's settings in gSender (Configuration → Firmware): steps per mm, speeds, accelerations and travel of each axis (`$100` to `$132`), axis directions (`$3`) and maximum spindle speed (`$30`). The defaults are those of the author's machine and probably do not suit yours. Details in the [guide](docs/GUIDE.en.md), section 4.
 
 📖 [Full guide](docs/GUIDE.en.md) · 🎛️ [Pendant](docs/MANIVELLE.en.md) · 🔌 [USB protocol](docs/PROTOCOLE.md) (in French)
 
