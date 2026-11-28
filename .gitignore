@@ -1,0 +1,11 @@
+# Fichiers crees a l'usage (reglages personnels, journaux)
+reglages_grbl.json
+origines_piece.json
+config_passerelle.json
+config_manivelle.json
+passerelle_journal.txt
+xhc_log_*.csv
+
+# Python
+__pycache__/
+*.pyc
